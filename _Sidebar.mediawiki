@@ -1,0 +1,14 @@
+dotoriwiki/
+├── backend/
+│   ├── models/         # User, WikiDoc, BlockedIP 등
+│   ├── routes/         # auth, wiki, admin 등
+│   ├── middleware/     # blockFilter.js (뻘문서 필터링 및 IP 차단)
+│   ├── app.js          # Express 메인 서버
+│   └── config/
+├── frontend/
+│   ├── src/
+│   │   ├── pages/      # Login, Signup, WikiList, WikiView, WikiEdit, PersonRegister 등
+│   │   ├── components/ # Header, Footer, WikiCard 등
+│   │   └── App.js
+│   └── public/
+└── README.md
